@@ -1,4 +1,4 @@
-# OS Command Injection — PortSwigger Labs Cheat Sheet (Remastered)
+# OS Command Injection — PortSwigger Labs Cheat Sheet 
 
 This document reorganizes PortSwigger Web Security Academy material and community lab notes by **exploitation path**, rather than by scattered payloads. Use it as an ordered checklist when testing command injection.
 
